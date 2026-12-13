@@ -14,11 +14,11 @@
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1796603654,
-        "narHash": "sha256-yzQEFBqe3rMWrRrYMPDU22KDnYLOXUhR9qxwr32hxkA=",
+        "lastModified": 1797108573,
+        "narHash": "sha256-aU0yJTmpW5IAtP7QbLRYQHfghYPciYHNKDGu4oh+rmo=",
         "owner": "hyprwm",
         "repo": "aquamarine",
-        "rev": "409a243871a540c75d3c9be79a074469075f26fe",
+        "rev": "0ae9fd29baf4453bd0d4a7795719191a36a2ccd6",
         "type": "github"
       },
       "original": {
@@ -70,11 +70,11 @@
       },
       "locked": {
         "dir": "pkgs/firefox-addons",
-        "lastModified": 1796961785,
-        "narHash": "sha256-d7aquyojEJFEDX1B0PjwbhZlKmJeKLWUIorGU0WNCR0=",
+        "lastModified": 1797048159,
+        "narHash": "sha256-uq6QyWz58n+g/oPixt4N1aiFNk/UAx04kTpjQsTTDjA=",
         "owner": "rycee",
         "repo": "nur-expressions",
-        "rev": "af09d3713783c244a094baf73a998729b3f03af4",
+        "rev": "4911fd31906922b121719f80f431af3af389301e",
         "type": "gitlab"
       },
       "original": {
@@ -209,11 +209,11 @@
         "systems": "systems_3"
       },
       "locked": {
-        "lastModified": 1796321626,
-        "narHash": "sha256-frybEbbKaAqkX54TITmsb35rwxPJoSr68/U3XYMgWM0=",
+        "lastModified": 1797074375,
+        "narHash": "sha256-DYuFIAXjUn6LwMGrLhBkwR/RrPFBdYpO9vr6Et5oDnU=",
         "owner": "hyprwm",
         "repo": "hypridle",
-        "rev": "5238d557ed5f178d5695637f4fb55e1569596802",
+        "rev": "cd80b03e1fafe04dd21ba9938cf0401d97975b65",
         "type": "github"
       },
       "original": {
@@ -257,11 +257,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797015417,
-        "narHash": "sha256-BwD6l/6rEQJe6u+C01otpf2CnC1sS13B1sMzCDc3pQE=",
+        "lastModified": 1797096029,
+        "narHash": "sha256-J+AWdJfdYWj1rDZO5fRhyGkmSenci0MDvPYXrAPcKx4=",
         "ref": "refs/heads/main",
-        "rev": "9728a2f9a925dd06e74503be9fd74493eb39cafe",
-        "revCount": 8303,
+        "rev": "250940bc9dee84270f53a61281c26f0b3148ab39",
+        "revCount": 8336,
         "submodules": true,
         "type": "git",
         "url": "https://github.com/hyprwm/Hyprland"
@@ -823,11 +823,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1796906369,
-        "narHash": "sha256-vEeIESsXzY8A7cbv5ZdZ47ManqEcfrxcX6qUUvoxqQU=",
+        "lastModified": 1797081500,
+        "narHash": "sha256-9IrIkP24q8lL2Qz/8d5hYRzlhDS9XdkPXGpvbwTc368=",
         "owner": "nixos",
         "repo": "nixos-hardware",
-        "rev": "0837393fc236f9decb96b58db40e637cef852410",
+        "rev": "30df15cf202a5afb53eb10139ae6b8dc7ab2c920",
         "type": "github"
       },
       "original": {
