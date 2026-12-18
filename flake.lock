@@ -259,11 +259,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797547199,
-        "narHash": "sha256-POj5aSUrgKj6RYvSUMamZ0RZqwEjVhyaKRmR+5D/QC8=",
+        "lastModified": 1797603528,
+        "narHash": "sha256-pTfysS37PH798iYSCwoNz7E9vMZN8AGzrTLgQiVQ22c=",
         "ref": "refs/heads/main",
-        "rev": "7648e2ed31588680d6c67a75ce7127e0df674995",
-        "revCount": 8449,
+        "rev": "8b1afa010f2d5070001958508ad69811267ebac0",
+        "revCount": 8462,
         "submodules": true,
         "type": "git",
         "url": "https://github.com/hyprwm/Hyprland"
