@@ -37,6 +37,7 @@
       inputs.hyprwayland-scanner.follows = "hyprwayland-scanner";
       inputs.hyprland-protocols.follows = "hyprland-protocols";
       inputs.aquamarine.follows = "aquamarine";
+      inputs.hyprtoolkit.follows = "hyprtoolkit";
     };
 
     hyprlang = {
@@ -62,12 +63,23 @@
       inputs.hyprutils.follows = "hyprutils";
       inputs.hyprgraphics.follows = "hyprgraphics";
       inputs.hyprwayland-scanner.follows = "hyprwayland-scanner";
+      inputs.hyprtoolkit.follows = "hyprtoolkit";
     };
 
     hyprpicker = {
       url = "github:hyprwm/hyprpicker";
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.hyprutils.follows = "hyprutils";
+      inputs.hyprwayland-scanner.follows = "hyprwayland-scanner";
+    };
+
+    hyprtoolkit = {
+      url = "github:hyprwm/hyprtoolkit";
+      inputs.nixpkgs.follows = "nixpkgs";
+      inputs.aquamarine.follows = "aquamarine";
+      inputs.hyprutils.follows = "hyprutils";
+      inputs.hyprlang.follows = "hyprlang";
+      inputs.hyprgraphics.follows = "hyprgraphics";
       inputs.hyprwayland-scanner.follows = "hyprwayland-scanner";
     };
 
@@ -80,6 +92,7 @@
       inputs.hyprwayland-scanner.follows = "hyprwayland-scanner";
       inputs.aquamarine.follows = "aquamarine";
       inputs.hyprgraphics.follows = "hyprgraphics";
+      inputs.hyprtoolkit.follows = "hyprtoolkit";
     };
 
     hyprland-protocols = {
