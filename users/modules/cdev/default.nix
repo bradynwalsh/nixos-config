@@ -14,10 +14,12 @@
     pkgs.pkg-config
     pkgs.openssl
     pkgs.openssl.dev
+
+    pkgs.pcsclite.dev
   ];
 
   home.sessionVariables = {
-    PKG_CONFIG_PATH = "${pkgs.openssl.dev}/lib/pkgconfig";
+    PKG_CONFIG_PATH = "${pkgs.openssl.dev}/lib/pkgconfig:${pkgs.pcsclite.dev}/lib/pkgconfig";
     LIBCLANG_PATH = "${pkgs.libclang.lib}/lib";
   };
 }

@@ -10,7 +10,7 @@
         position = "top";
 
         modules-left = [
-          "hyprland/workspaces"
+          "ext/workspaces"
           "clock"
           "custom/weather"
         ];
@@ -31,7 +31,7 @@
           max-length = 70;
         };
 
-        "hyprland/workspaces" = {
+        "ext/workspaces" = {
           disable-scroll = false;
           format = "{icon}";
           format_focused = "< %g ● >";
@@ -50,8 +50,9 @@
             "urgent" = "";
             "focused" = "";
           };
-          on-scroll-up = "hyprctl dispatch workspace e+1";
-          on-scroll-down = "hyprctl dispatch workspace e-1";
+          on-click = "activate";
+          on-scroll-up = "hyprctl dispatch 'hl.dsp.focus({ workspace = \"+1\" })'";
+          on-scroll-down = "hyprctl dispatch 'hl.dsp.focus({ workspace = \"-1\" })'";
         };
 
         clock = {
@@ -63,7 +64,7 @@
         "custom/weather" = {
           interval = 60;
           format = "{}";
-          exec = "${pkgs.curl}/bin/curl \"wttr.in?format=%I+%c+%t\"";
+          exec = "${pkgs.curl}/bin/curl \"https://wttr.in?format=%c+%t\"";
         };
 
         tray = {

@@ -3,6 +3,7 @@
 {
   programs.git.enable = true;
   programs.ssh.startAgent = true;
+  programs.ssh.enableAskPassword = true;
   programs.fish.enable = true;
 
   environment.systemPackages = [

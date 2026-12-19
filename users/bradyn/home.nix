@@ -16,6 +16,7 @@
     ../applications/7zip.nix
     ../applications/awscli.nix
     ../applications/zed.nix
+    ../applications/xca.nix
     ../applications/xh.nix
     ../modules/terminal
     ../modules/desktop
@@ -41,6 +42,7 @@
     pkgs.wget
     pkgs.jq
     pkgs.yt-dlp
+    pkgs.qrtool
   ];
 
   programs.home-manager.enable = true;
