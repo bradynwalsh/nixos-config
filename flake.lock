@@ -70,11 +70,11 @@
       },
       "locked": {
         "dir": "pkgs/firefox-addons",
-        "lastModified": 1797652942,
-        "narHash": "sha256-UdUCS81zXuOWlCGIFiY/nENkQIRmT4/r8tNhxu2Fg08=",
+        "lastModified": 1797739376,
+        "narHash": "sha256-QwazafgYx7lbhNtMmQ8E4KlnTMiY3/GpHqTXFRnU/WI=",
         "owner": "rycee",
         "repo": "nur-expressions",
-        "rev": "d44763c9a8793ee456b192d6de6714f842cef4e0",
+        "rev": "b3a48abcd61ca9689b2244c589015cf301c2d5d0",
         "type": "gitlab"
       },
       "original": {
@@ -259,11 +259,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797706322,
-        "narHash": "sha256-FbVMCt6pdi3TWnB7tWUsV8SO6GrtijrDGJm7VXOo9+k=",
+        "lastModified": 1797766271,
+        "narHash": "sha256-jfrxFBD2RXkqzHKyLYOO2npI0hEg0LW+fLn2qHbx+bM=",
         "ref": "refs/heads/main",
-        "rev": "4e734b41349341dd8453834a1dcd5ce7406e2129",
-        "revCount": 8510,
+        "rev": "9c78b84e74d768ab96da086ee959a875d1803374",
+        "revCount": 8512,
         "submodules": true,
         "type": "git",
         "url": "https://github.com/hyprwm/Hyprland"
@@ -515,11 +515,11 @@
         "systems": "systems_11"
       },
       "locked": {
-        "lastModified": 1797700608,
-        "narHash": "sha256-WMydWcvmZPjaFntB4Fq4yZoSxgMEU/ZuuvXwkUjWdQg=",
+        "lastModified": 1797717264,
+        "narHash": "sha256-xBwt9UlESf/BOxAQxb5AwKoAJHJmZw8s+kWUvv2Lo3E=",
         "owner": "hyprwm",
         "repo": "hyprtoolkit",
-        "rev": "fd1518895428a94f5c54121e7e68234907702506",
+        "rev": "b5cd04422bb108a48b83cd55881bb97b2d7b0341",
         "type": "github"
       },
       "original": {
@@ -710,11 +710,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1794657966,
-        "narHash": "sha256-Yb47Gb1KlSGsedQuAqdDz/NNr9goz9PI+uCBDybN9Cs=",
+        "lastModified": 1797774781,
+        "narHash": "sha256-NVM0Q9lDpRPsT+XrKWGMcDbxLaxtixefMrGPk6xVndc=",
         "owner": "nix-community",
         "repo": "lanzaboote",
-        "rev": "69c7f74b872aae4f360bdd0050106e0fddfed7aa",
+        "rev": "0600f629bf7ab7443b78f9bef39060cc8de61ce5",
         "type": "github"
       },
       "original": {
@@ -869,11 +869,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796436265,
-        "narHash": "sha256-FvrkC+tXHYwaAMUzBfKDwbQIvxBHfwhRmUEOt8Tr8gc=",
+        "lastModified": 1796704025,
+        "narHash": "sha256-aE8NIdGrZ/b9c6htSyYU7kl9tEXyLayCduCYMewX1Yw=",
         "owner": "Mic92",
         "repo": "sops-nix",
-        "rev": "c60841d57ffe90c58b845298e873b63cca15afdd",
+        "rev": "031cadb3ecf121a36c6808fd920bc7475e4215e7",
         "type": "github"
       },
       "original": {
