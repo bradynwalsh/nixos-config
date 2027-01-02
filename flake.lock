@@ -70,11 +70,11 @@
       },
       "locked": {
         "dir": "pkgs/firefox-addons",
-        "lastModified": 1798776163,
-        "narHash": "sha256-tJpWT5NnJkmaxnQoOc+lexsGghUfSRQzoUDSKvo49Jw=",
+        "lastModified": 1798862564,
+        "narHash": "sha256-AsqnB49I7vtsfOOTNFNbpA77f/4infGhg16rk83yKmo=",
         "owner": "rycee",
         "repo": "nur-expressions",
-        "rev": "9f1244e1fe320d36558307771a81a8d29aa63257",
+        "rev": "86b837e20f4e64b33d98b3ab87d4453fa8006aa6",
         "type": "gitlab"
       },
       "original": {
@@ -123,11 +123,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798822959,
-        "narHash": "sha256-tpjTkpqqz2Ycv+to7TDnCtRO4O4UtjpN5cqQ5/bnE6k=",
+        "lastModified": 1798866172,
+        "narHash": "sha256-YA3nXMeAvFSJS+EE3YsEqKlcpqaScnBhdDHcjNKgaKI=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "4b19d9a87173599cbc6fe1b58d6ca4515d93fdd5",
+        "rev": "ac63180fc2341417bb311f18ef021fe1ec2dcb9c",
         "type": "github"
       },
       "original": {
@@ -259,11 +259,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798828904,
-        "narHash": "sha256-dRpj5D/GVtvZ/FI9iHNcBNvxfsQH2ziOpg3gl/Kice0=",
+        "lastModified": 1798837982,
+        "narHash": "sha256-l4nLhsXq6wCAa5E2meZh9iZX5Xd2yHS3amNviTlPCDQ=",
         "ref": "refs/heads/main",
-        "rev": "8aa1702ba513ba61703ebd160be533fc2e88b3e7",
-        "revCount": 8567,
+        "rev": "87679d0f2626d85a2eb361585aeaa43e21bc3e8f",
+        "revCount": 8569,
         "submodules": true,
         "type": "git",
         "url": "https://github.com/hyprwm/Hyprland"
@@ -379,11 +379,11 @@
         "systems": "systems_7"
       },
       "locked": {
-        "lastModified": 1798806523,
-        "narHash": "sha256-0z4jwWpjrtiZfD4Yg9jJ4Goq07KzfXgJqFxcl3fZvt4=",
+        "lastModified": 1798843846,
+        "narHash": "sha256-E+Z9g+wV4xrivR5t7andM+1nlkOFOPgddO1BPzWgw84=",
         "owner": "hyprwm",
         "repo": "hyprlang",
-        "rev": "10f32124208872b7a7d1a07e5087e06ab2de346f",
+        "rev": "2af8432673294ba41355d09830d7468e9bb34790",
         "type": "github"
       },
       "original": {
@@ -515,11 +515,11 @@
         "systems": "systems_11"
       },
       "locked": {
-        "lastModified": 1798811274,
-        "narHash": "sha256-si7lRKNkr+znXMfrrZM03RiF2f5qpRyaPdMqIknAKL8=",
+        "lastModified": 1798837990,
+        "narHash": "sha256-BhYfMTgeq5nKCewH0VL5BiGZjto+TLnfobe8x3hgXO0=",
         "owner": "hyprwm",
         "repo": "hyprtoolkit",
-        "rev": "bda61ddfc4cf304a065c8bbc4dd713b686438c55",
+        "rev": "e1d712722070fcbb1e926625c816e88032160814",
         "type": "github"
       },
       "original": {
